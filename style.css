@@ -1,0 +1,28 @@
+body{
+    font-family: 'Courier New', Courier, monospace
+    ;
+    background-color: black;
+    color: antiquewhite;
+    }
+    h1{
+        color: blue;
+    }
+    a{
+        color: beige;
+            }
+     a:hover{
+        color:aquamarine
+     }     
+     ul >li{
+        font-weight: bold;
+     }  
+     p::first-letter{
+        font-size: 200%;
+        color:blueviolet;
+     }
+     ul li::before{
+        content: "🚀";
+     }
+     a::after{
+        content: "🌌";
+     }
